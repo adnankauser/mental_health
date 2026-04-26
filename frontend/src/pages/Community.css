@@ -1,0 +1,79 @@
+.community-page .page-header { margin-bottom: 1.5rem; }
+.community-grid { display: grid; grid-template-columns: 340px 1fr; gap: 1.25rem; align-items: start; }
+.card {
+  background: linear-gradient(155deg, rgba(15,23,42,0.95), rgba(30,41,59,0.8));
+  border: 1px solid rgba(148,163,184,0.22); border-radius: 1.1rem; padding: 1.25rem;
+}
+.card h3 { margin: 0 0 1rem; font-size: 1rem; font-weight: 600; }
+.post-form label { display: block; margin-bottom: 0.85rem; font-size: 0.88rem; color: #cbd5e1; }
+.post-form select, .post-form textarea {
+  width: 100%; margin-top: 0.3rem; padding: 0.6rem 0.75rem;
+  background: rgba(2,6,23,0.8); border: 1px solid rgba(148,163,184,0.25);
+  border-radius: 0.6rem; color: #e5e7eb; font-size: 0.9rem; box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+.post-form select:focus, .post-form textarea:focus { outline: none; border-color: rgba(56,189,248,0.5); }
+.post-form textarea { resize: vertical; min-height: 90px; }
+.post-form button {
+  width: 100%; padding: 0.7rem; border: none; border-radius: 0.65rem;
+  background: linear-gradient(120deg, #38bdf8, #6366f1); color: white;
+  font-weight: 600; cursor: pointer; font-size: 0.9rem; margin-top: 0.5rem;
+  transition: opacity 0.2s;
+}
+.post-form button:hover { opacity: 0.9; }
+.error-text { color: #fca5a5; font-size: 0.85rem; margin: 0.5rem 0; }
+
+.posts-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
+.refresh-btn {
+  padding: 0.35rem 0.75rem; background: rgba(56,189,248,0.1);
+  border: 1px solid rgba(56,189,248,0.3); border-radius: 0.5rem;
+  color: #7dd3fc; cursor: pointer; font-size: 0.82rem;
+}
+.post-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; }
+.post-item {
+  padding: 1rem; border-radius: 0.85rem;
+  background: rgba(15,23,42,0.7); border: 1px solid rgba(148,163,184,0.15);
+  transition: border-color 0.18s;
+}
+.post-item:hover { border-color: rgba(148,163,184,0.3); }
+.tag {
+  display: inline-block; padding: 0.2rem 0.6rem; border-radius: 999px;
+  background: rgba(56,189,248,0.12); color: #7dd3fc; font-size: 0.72rem; font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.post-content { margin: 0.4rem 0; font-size: 0.9rem; color: #cbd5e1; line-height: 1.55; }
+.timestamp { font-size: 0.72rem; color: #475569; }
+.post-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-top: 0.6rem; }
+.like-btn {
+  padding: 0.3rem 0.65rem; background: transparent;
+  border: 1px solid rgba(148,163,184,0.2); border-radius: 999px;
+  color: #94a3b8; cursor: pointer; font-size: 0.82rem; transition: all 0.18s;
+}
+.like-btn:hover { background: rgba(248,113,113,0.1); color: #fca5a5; border-color: rgba(248,113,113,0.3); }
+.like-btn.liked { color: #f87171; border-color: rgba(248,113,113,0.4); background: rgba(248,113,113,0.08); }
+.report-btn {
+  padding: 0.3rem 0.65rem; background: transparent; border: none;
+  color: #475569; cursor: pointer; font-size: 0.78rem;
+}
+.report-btn:hover { color: #94a3b8; }
+.comment-form { display: flex; gap: 0.35rem; align-items: center; }
+.comment-form input {
+  flex: 1; padding: 0.35rem 0.6rem; background: rgba(2,6,23,0.8);
+  border: 1px solid rgba(148,163,184,0.2); border-radius: 0.5rem;
+  color: #e5e7eb; font-size: 0.82rem;
+}
+.comment-form button {
+  padding: 0.35rem 0.65rem; background: rgba(56,189,248,0.15);
+  border: 1px solid rgba(56,189,248,0.3); border-radius: 0.5rem;
+  color: #7dd3fc; cursor: pointer; font-size: 0.82rem;
+}
+.report-box { margin-top: 0.5rem; display: flex; gap: 0.5rem; }
+.report-box input { flex: 1; padding: 0.4rem 0.6rem; background: rgba(2,6,23,0.8); border: 1px solid rgba(148,163,184,0.2); border-radius: 0.5rem; color: #e5e7eb; font-size: 0.82rem; }
+.report-box button { padding: 0.4rem 0.75rem; background: rgba(239,68,68,0.15); color: #fca5a5; border: 1px solid rgba(239,68,68,0.3); border-radius: 0.5rem; cursor: pointer; font-size: 0.82rem; }
+.comments-list { list-style: none; padding: 0.5rem 0 0; margin: 0.5rem 0 0; border-top: 1px solid rgba(51,65,85,0.4); display: flex; flex-direction: column; gap: 0.3rem; }
+.comments-list li { font-size: 0.82rem; color: #94a3b8; padding: 0.2rem 0; }
+.comment-meta { color: #475569; font-size: 0.72rem; margin-left: 0.5rem; }
+.empty-posts { color: #64748b; font-size: 0.9rem; padding: 1rem 0; }
+@media (max-width: 768px) {
+  .community-grid { grid-template-columns: 1fr; }
+}

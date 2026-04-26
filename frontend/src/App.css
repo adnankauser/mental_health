@@ -1,0 +1,64 @@
+/* App-level styles — most component styles are in their own CSS files */
+
+.app-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: radial-gradient(circle at 8% 6%, rgba(56,189,248,0.14), transparent 28%),
+    radial-gradient(circle at 92% 14%, rgba(168,85,247,0.13), transparent 32%),
+    linear-gradient(160deg, #0b1120, #020617 60%);
+  color: #e5e7eb;
+}
+
+/* Risk color utilities */
+.risk-low { color: #34d399; }
+.risk-moderate { color: #fbbf24; }
+.risk-high { color: #f87171; }
+
+/* Alert box */
+.alert {
+  padding: 0.85rem 1rem; border-radius: 0.85rem;
+  background: rgba(248,113,113,0.1); border: 1px solid rgba(248,113,113,0.5);
+  font-size: 0.9rem; color: #fecaca;
+}
+
+/* Scale legend */
+.scale-legend {
+  list-style: none; padding: 0; margin: 0 0 1rem;
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; font-size: 0.82rem; color: #94a3b8;
+}
+
+/* Assessment question row */
+.assessment-row {
+  display: flex; justify-content: space-between; align-items: center;
+  gap: 0.75rem; margin-bottom: 0.6rem; font-size: 0.88rem;
+}
+.assessment-row select { max-width: 190px; }
+.question-text { flex: 1; color: #cbd5e1; }
+
+/* History list */
+.history-list { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.history-list li {
+  display: flex; justify-content: space-between; gap: 1rem;
+  padding: 0.45rem 0; border-bottom: 1px solid rgba(51,65,85,0.4);
+  font-size: 0.85rem; color: #94a3b8;
+}
+.history-list li:last-child { border-bottom: none; }
+
+/* Mood list */
+.mood-list { list-style: none; padding: 0; margin: 0.75rem 0 0; }
+.mood-list li {
+  display: flex; justify-content: space-between; gap: 0.75rem;
+  padding: 0.35rem 0; border-bottom: 1px dashed rgba(55,65,81,0.5);
+  font-size: 0.85rem;
+}
+
+/* Tag pill */
+.tag {
+  display: inline-block; padding: 0.15rem 0.6rem; border-radius: 999px;
+  background: rgba(56,189,248,0.12); color: #bae6fd; font-size: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .app-shell { grid-template-columns: 1fr; }
+}

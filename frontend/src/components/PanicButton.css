@@ -1,0 +1,19 @@
+.panic-wrap { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.panic-btn {
+  padding: 1rem 2.5rem; border: none; border-radius: 1rem;
+  color: white; font-weight: 800; font-size: 1.1rem; cursor: pointer;
+  letter-spacing: 0.05em; min-width: 220px;
+  box-shadow: 0 8px 24px rgba(239,68,68,0.4);
+}
+.panic-btn:disabled { cursor: not-allowed; }
+.panic-confirm-text {
+  font-size: 0.82rem; color: #94a3b8; text-align: center; max-width: 280px;
+  display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+}
+.panic-cancel {
+  background: transparent; border: 1px solid rgba(148,163,184,0.3);
+  color: #64748b; border-radius: 0.4rem; padding: 0.3rem 0.75rem;
+  cursor: pointer; font-size: 0.8rem;
+}
+.panic-sent-text { font-size: 0.85rem; color: #6ee7b7; text-align: center; }
+.panic-sent-text a { color: #60a5fa; }

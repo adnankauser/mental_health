@@ -1,0 +1,78 @@
+.planner-page .page-header { margin-bottom: 1.5rem; }
+.planner-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; }
+.card {
+  background: linear-gradient(155deg, rgba(15,23,42,0.95), rgba(30,41,59,0.8));
+  border: 1px solid rgba(148,163,184,0.22); border-radius: 1.1rem; padding: 1.25rem;
+}
+.card h3 { margin: 0 0 0.75rem; font-size: 1rem; font-weight: 600; }
+
+.mode-tabs { display: flex; gap: 0.4rem; flex-wrap: wrap; margin-bottom: 1.25rem; }
+.mode-tabs button {
+  padding: 0.4rem 0.75rem; background: rgba(15,23,42,0.8);
+  border: 1px solid rgba(148,163,184,0.2); border-radius: 999px;
+  color: #64748b; cursor: pointer; font-size: 0.8rem; transition: all 0.18s;
+}
+.mode-tabs button.active { background: rgba(56,189,248,0.15); color: #7dd3fc; border-color: rgba(56,189,248,0.4); }
+
+.timer-circle-wrap {
+  position: relative; width: 160px; height: 160px; margin: 0 auto 1.25rem;
+}
+.timer-svg { width: 100%; height: 100%; }
+.timer-display {
+  position: absolute; inset: 0; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 0.2rem;
+}
+.big-time { font-size: 2rem; font-weight: 700; font-variant-numeric: tabular-nums; color: #e5e7eb; }
+.timer-mode-label { font-size: 0.72rem; color: #64748b; }
+
+.timer-actions { display: flex; gap: 0.6rem; justify-content: center; flex-wrap: wrap; margin-bottom: 1rem; }
+.timer-actions button {
+  padding: 0.55rem 1rem; background: linear-gradient(120deg, #38bdf8, #6366f1);
+  border: none; border-radius: 0.65rem; color: white; font-weight: 600;
+  cursor: pointer; font-size: 0.88rem; transition: opacity 0.2s, transform 0.2s;
+}
+.timer-actions button:hover:not(:disabled) { opacity: 0.9; transform: translateY(-1px); }
+.timer-actions button:disabled { opacity: 0.4; cursor: not-allowed; transform: none; }
+.timer-actions .reset-btn { background: rgba(148,163,184,0.15); border: 1px solid rgba(148,163,184,0.3); }
+
+.sessions-count { display: flex; align-items: center; gap: 0.5rem; justify-content: center; margin-bottom: 0.75rem; }
+.session-dot { width: 10px; height: 10px; border-radius: 50%; background: rgba(148,163,184,0.2); border: 1px solid rgba(148,163,184,0.3); }
+.session-dot.done { background: #38bdf8; border-color: #38bdf8; }
+.sessions-label { font-size: 0.78rem; color: #64748b; }
+
+.motivation-text {
+  text-align: center; font-size: 0.85rem; color: #94a3b8; font-style: italic;
+  animation: fadeIn 0.5s ease;
+}
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+.breathing-desc { color: #94a3b8; font-size: 0.85rem; margin: 0 0 1rem; }
+.breathing-steps { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 0.6rem; margin: 0 0 1rem; }
+.breathing-steps li { display: flex; align-items: center; gap: 0.6rem; font-size: 0.88rem; color: #cbd5e1; }
+.step-num-sm {
+  width: 1.5rem; height: 1.5rem; border-radius: 50%; flex-shrink: 0;
+  background: linear-gradient(120deg, #38bdf8, #6366f1);
+  display: flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700;
+}
+.breathing-tip {
+  padding: 0.65rem; border-radius: 0.6rem; font-size: 0.83rem;
+  background: rgba(56,189,248,0.08); border: 1px solid rgba(56,189,248,0.2); color: #bae6fd;
+}
+.study-tips { padding-left: 0; list-style: none; display: flex; flex-direction: column; gap: 0.5rem; margin: 0; }
+.study-tips li { font-size: 0.85rem; color: #94a3b8; padding: 0.4rem 0; border-bottom: 1px solid rgba(51,65,85,0.3); }
+.study-tips li:last-child { border-bottom: none; }
+
+.habits-desc { color: #94a3b8; font-size: 0.85rem; margin: 0 0 0.75rem; }
+.habits-list { list-style: none; padding: 0; margin: 0 0 0.75rem; display: flex; flex-direction: column; gap: 0.4rem; }
+.habits-list li {
+  display: flex; align-items: center; gap: 0.6rem; padding: 0.6rem 0.75rem;
+  border-radius: 0.6rem; cursor: pointer; font-size: 0.88rem;
+  background: rgba(15,23,42,0.6); border: 1px solid rgba(148,163,184,0.15);
+  transition: all 0.18s; color: #94a3b8;
+}
+.habits-list li:hover { border-color: rgba(56,189,248,0.3); color: #cbd5e1; }
+.habits-list li.checked { background: rgba(16,185,129,0.1); border-color: rgba(16,185,129,0.3); color: #6ee7b7; }
+.habit-icon { font-size: 1rem; flex-shrink: 0; }
+.habit-text { flex: 1; }
+.habit-check { color: #34d399; font-weight: 700; }
+.habits-score { font-size: 0.85rem; color: #64748b; text-align: center; }

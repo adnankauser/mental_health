@@ -1,0 +1,97 @@
+.app-shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: radial-gradient(circle at 10% 8%, rgba(56,189,248,0.14), transparent 28%),
+    radial-gradient(circle at 86% 10%, rgba(168,85,247,0.13), transparent 30%),
+    linear-gradient(160deg, #0b1120, #020617 65%);
+  color: #e5e7eb;
+  font-family: system-ui, -apple-system, sans-serif;
+  position: relative;
+}
+.sidebar {
+  background: linear-gradient(180deg, rgba(11,17,32,0.98), rgba(2,6,23,0.95));
+  padding: 1.5rem 1rem;
+  border-right: 1px solid rgba(148,163,184,0.18);
+  display: flex; flex-direction: column; gap: 1rem;
+  backdrop-filter: blur(12px);
+  position: sticky; top: 0; height: 100vh; overflow-y: auto;
+}
+.logo-wrap {
+  display: flex; align-items: center; gap: 0.5rem;
+  text-decoration: none; padding: 0.25rem 0;
+}
+.logo-icon-sm { font-size: 1.4rem; }
+.logo-text {
+  font-size: 1.2rem; font-weight: 800;
+  background: linear-gradient(120deg, #38bdf8, #a855f7, #10b981);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.sidebar-user-info {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 0.75rem; border-radius: 0.75rem;
+  background: rgba(15,23,42,0.6); border: 1px solid rgba(148,163,184,0.15);
+}
+.user-avatar {
+  width: 2.2rem; height: 2.2rem; border-radius: 50%;
+  background: linear-gradient(120deg, #38bdf8, #6366f1);
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-size: 0.95rem; flex-shrink: 0;
+}
+.sidebar-user-name { margin: 0; font-size: 0.88rem; font-weight: 600; color: #e5e7eb; }
+.sidebar-user-role { margin: 0; font-size: 0.75rem; color: #64748b; }
+.sidebar-nav { display: flex; flex-direction: column; gap: 0.2rem; flex: 1; }
+.nav-link {
+  display: flex; align-items: center; gap: 0.6rem;
+  padding: 0.6rem 0.85rem; border-radius: 0.65rem;
+  color: #94a3b8; text-decoration: none; font-size: 0.88rem;
+  transition: background 0.18s ease, color 0.18s ease, transform 0.18s ease;
+}
+.nav-link:hover {
+  background: rgba(56,189,248,0.1); color: #e5e7eb;
+  transform: translateX(3px);
+}
+.nav-link.active {
+  background: rgba(56,189,248,0.18); color: #7dd3fc;
+  border: 1px solid rgba(56,189,248,0.3); font-weight: 600;
+}
+.nav-link.emergency-btn { color: #fca5a5; background: rgba(220,38,38,0.1); }
+.nav-link.emergency-btn:hover { background: rgba(220,38,38,0.2); color: #fecaca; }
+.nav-icon { font-size: 1rem; width: 1.2rem; text-align: center; flex-shrink: 0; }
+.logout-btn {
+  padding: 0.55rem 0.85rem; background: transparent;
+  border: 1px solid rgba(148,163,184,0.25); color: #64748b;
+  border-radius: 0.6rem; cursor: pointer; font-size: 0.85rem;
+  text-align: left; transition: background 0.18s, color 0.18s;
+  display: flex; align-items: center; gap: 0.5rem;
+}
+.logout-btn:hover { background: rgba(239,68,68,0.12); color: #fca5a5; border-color: rgba(239,68,68,0.3); }
+.main-content { padding: 1.75rem 2rem; overflow-y: auto; min-height: 100vh; }
+.mobile-menu-btn {
+  display: none; position: fixed; top: 1rem; left: 1rem; z-index: 200;
+  background: rgba(15,23,42,0.9); border: 1px solid rgba(148,163,184,0.3);
+  color: #e5e7eb; border-radius: 0.5rem; padding: 0.5rem 0.75rem;
+  cursor: pointer; font-size: 1.1rem; backdrop-filter: blur(8px);
+}
+.sidebar-overlay {
+  display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.5);
+  z-index: 99; backdrop-filter: blur(2px);
+}
+@media (max-width: 768px) {
+  .app-shell { grid-template-columns: 1fr; }
+  .mobile-menu-btn { display: flex; align-items: center; }
+  .sidebar {
+    position: fixed; left: -280px; top: 0; bottom: 0; width: 260px;
+    z-index: 100; transition: left 0.28s ease; height: 100vh;
+  }
+  .sidebar.sidebar-open { left: 0; }
+  .sidebar-overlay { display: block; }
+  .main-content { padding: 1rem; padding-top: 4rem; }
+}
+
+/* Sidebar mood selector */
+.sidebar-mood { padding: 0.5rem 0; }
+.sidebar-mood .mood-selector { padding: 0.6rem 0.75rem; background: rgba(15,23,42,0.5); border-radius: 0.75rem; border: 1px solid rgba(148,163,184,0.12); }
+.sidebar-mood .mood-options { gap: 0.3rem; flex-wrap: wrap; }
+.sidebar-mood .mood-option { min-width: 36px; padding: 0.35rem; }
+.sidebar-mood .mood-emoji { font-size: 1.1rem; }
